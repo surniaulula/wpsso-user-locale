@@ -12,7 +12,7 @@ Requires Plugins: wpsso
 Requires PHP: 7.4.33
 Requires At Least: 6.0
 Tested Up To: 7.2
-Stable Tag: 4.5.0
+Stable Tag: 4.6.0
 
 Quick and easy locale / language / region selector for the WordPress admin toolbar.
 
